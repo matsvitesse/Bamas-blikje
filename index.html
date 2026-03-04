@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bama's – De Alcoholische Drank Voor Actieve Sporters</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #f4fbff; color: #123; }
+
+    header {
+      background: linear-gradient(135deg, #00b4d8, #0077b6);
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { font-weight: 800; font-size: 28px; }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom, #00b4d8, #90e0ef);
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto 30px auto;
+    }
+
+    .btn {
+      background: #ffb703;
+      color: #123;
+      padding: 14px 30px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover { background: #ffd166; }
+
+    .section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .section h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #0077b6;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card h4 { margin-bottom: 10px; color: #00b4d8; }
+
+    .pricing {
+      background: #e0f7ff;
+      border-radius: 20px;
+      padding: 40px;
+      margin-top: 40px;
+    }
+
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 30px;
+      margin-top: 60px;
+    }
+
+    .disclaimer {
+      font-size: 12px;
+      margin-top: 15px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bama's</h1>
+  <nav>
+    <a href="#product">Product</a>
+    <a href="#probleem">Probleem</a>
+    <a href="#verdienmodel">Verdienmodel</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>De Alcoholische Drank Voor Actieve Sporters</h2>
+    <p>Geniet sociaal, drink bewuster. Mango-Kiwi smaak, 5,5% alcohol en toegevoegde elektrolyten in een frisse 330ml ready-to-drink.</p>
+    <a href="#product" class="btn">Probeer Bama's</a>
+<br>
+<img src="bamas.PNG" alt="Bama's blikje" style="margin-top:20px; max-width:300px;">
+   
+  </div>
+</section>
+
+<section id="product" class="section">
+  <h3>Het Product</h3>
+  <div class="features">
+    <div class="card">
+      <h4>Mango-Kiwi Smaak</h4>
+      <p>Fris, tropisch en licht. Perfect na training of wedstrijd.</p>
+    </div>
+    <div class="card">
+      <h4>5,5% Alcohol</h4>
+      <p>Sociaal genieten zonder zwaar gevoel.</p>
+    </div>
+    <div class="card">
+      <h4>Elektrolyten + Zink</h4>
+      <p>Bevat natrium, kalium en magnesium.</p>
+    </div>
+  </div>
+</section>
+
+<section id="probleem" class="section">
+  <h3>Het Probleem</h3>
+  <p>Alcohol kan uitdroging en verlies van elektrolyten veroorzaken. Sporters willen sociaal drinken, maar zoeken een alternatief dat past bij hun actieve levensstijl.</p>
+  <br>
+  <h3>Onze Oplossing</h3>
+  <p>Bama's combineert alcohol met vocht en elektrolyten in een fris en vloeibaar drankje. Geen gezondheidsclaims — transparante ingrediënten en bewuste positionering.</p>
+</section>
+
+<section id="verdienmodel" class="section">
+  <h3>Verdienmodel</h3>
+  <div class="pricing">
+    <p><strong>Kostprijs:</strong> €1,65 per blikje</p>
+    <p><strong>Gemiddelde winkelprijs:</strong> €2,89</p>
+    <p><strong>Brutowinst per blikje:</strong> ± €1,24</p>
+    <br>
+    <p>Verkoop via supermarkten, festivals, horeca en studentenverenigingen. Marketing via influencers binnen sportcommunity's.</p>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h3>Klaar om te proberen?</h3>
+  <a href="#" class="btn">Bestel Nu</a>
+  <p class="disclaimer">18+ Drink verantwoord. Bama's maakt geen medische of gezondheidsclaims.</p>
+</section>
+
+<footer>
+  <p>© 2026 Bama's – Geniet verantwoord</p>
+</footer>
+
+</body>
+</html>
